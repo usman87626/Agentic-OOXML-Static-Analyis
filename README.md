@@ -1,6 +1,6 @@
-# OOXML Extractor + Agentic Analysis Engine
+# Agentic First Agentic Static Analysis of OOXML based Office Files
 
-Research-grade **Microsoft Office OOXML extractor** with LLM-powered security analysis and a React/Vite UI.
+ **Microsoft Office OOXML extractor** with LLM-powered security analysis and a React/Vite UI.
 
 > **Dual objective**: Extract *everything* from the Office document container, then
 > analyze it for phishing, malware, and evasion using a deterministic-first,
